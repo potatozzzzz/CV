@@ -1,0 +1,104 @@
+
+
+header {
+    margin-bottom: 25px;
+}
+
+.photo {
+    width: 120px;
+    height: 140px;
+    float: right;
+    border: 2px solid black;
+}
+
+
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+
+
+section {
+    margin-bottom: 25px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+
+
+input, textarea {
+    padding: 7px;
+}
+
+button {
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+
+
+footer {
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .photo {
+        float: none;
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 4px;
+    }
+
+    textarea {
+        max-width: 100%;
+    }
+
+}
+
+.social {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.social a {
+    font-size: 35px;
+    color: black;
+    text-decoration: none;
+}
+
+.social a:hover {
+    transform: scale(1.2);
+}
